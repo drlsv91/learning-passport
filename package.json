@@ -1,0 +1,65 @@
+{
+  "name": "learning-passport",
+  "version": "0.1.0",
+  "description": "Generate a learning passport PDF for a learner: a certificate-style cover, then a detailed record of subjects, levels, topics, quizzes, activities and time spent.",
+  "keywords": [
+    "learning",
+    "passport",
+    "pdf",
+    "certificate",
+    "education",
+    "progress-report",
+    "pdfkit"
+  ],
+  "license": "MIT",
+  "author": "Imara Systems",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint . && npm run typecheck",
+    "test": "vitest run",
+    "example": "npm run build && node examples/basic.ts",
+    "prepublishOnly": "npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "pdfkit": "^0.20.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^24.0.0",
+    "@types/pdfkit": "^0.17.7",
+    "eslint": "^9.39.0",
+    "pdf-lib": "^1.17.1",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.0",
+    "vitest": "^3.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codeimara/learning-passport.git"
+  },
+  "homepage": "https://github.com/codeimara/learning-passport#readme",
+  "bugs": {
+    "url": "https://github.com/codeimara/learning-passport/issues"
+  }
+}
