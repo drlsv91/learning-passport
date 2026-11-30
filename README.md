@@ -22,9 +22,13 @@ from entirely fictional data.
 
 ## Install
 
+The package is not on npm yet. Install it from GitHub (npm 12 and later turn off git installs unless you allow them):
+
 ```sh
-npm install learning-passport
+npm install github:codeimara/learning-passport --allow-git=all
 ```
+
+The package is compiled while it installs.
 
 ## Quick start
 
